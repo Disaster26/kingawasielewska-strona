@@ -1,0 +1,72 @@
+/* makiety sklepu i konta w podglądzie */
+.podglad-info{max-width:none!important;font-size:14.5px;color:var(--ink2);background:var(--szary);border-left:3px solid var(--kolo);padding:12px 16px;border-radius:4px;margin:0 0 32px}
+.podglad-msg{grid-column:1/-1;margin:6px 0 0;padding:12px 16px;border-radius:4px;background:#E6F2E8;color:#1E5A2B;font-weight:600;font-size:15px}
+.mala{font-size:14.5px;color:var(--ink2)}
+.form label input:not([type=checkbox]){display:block;width:100%;margin-top:6px;border:1px solid var(--linia);border-radius:4px;padding:12px 14px;font:400 16px/1.3 Manrope,Arial,sans-serif;background:#fff}
+.form label input:focus{outline:2px solid var(--bordo);outline-offset:1px}
+.form .pelna,.form h2,.form > p{grid-column:1/-1}
+.form h2{font-size:clamp(22px,2vw,27px);margin:0}
+.form .wybor{display:block;position:relative;padding-left:30px;font-weight:400;font-size:14.5px;line-height:1.45}
+.form .wybor input{position:absolute;left:0;top:1px;margin:0;accent-color:var(--bordo);width:18px;height:18px;flex:none}
+.form .btn{justify-self:stretch}
+.link{color:var(--bordo);text-decoration:underline;cursor:pointer}
+.koszyk,.kasa{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:clamp(24px,4vw,56px);align-items:start}
+.koszyk-poz{display:grid;grid-template-columns:120px 1fr auto;gap:20px;align-items:start;padding:20px;border:1px solid var(--linia);border-radius:6px}
+.koszyk-poz img{border-radius:4px;aspect-ratio:600/731;object-fit:cover;width:120px}
+.koszyk-poz h3{margin:0 0 .4em;font-size:21px}
+.koszyk-poz h3 a{color:var(--ink)!important;text-decoration:none}
+.koszyk-poz p{margin:0 0 .6em;font-size:15px;color:var(--ink2)}
+.koszyk-poz .usun{font-size:14px;text-decoration:underline;color:var(--ink2);cursor:pointer}
+.koszyk-poz .kw{font:500 24px/1 Lora,Georgia,serif;color:var(--bordo)!important;white-space:nowrap}
+.podsum{background:var(--szary);border-radius:6px;padding:clamp(20px,2.4vw,30px);position:sticky;top:calc(var(--head) + 20px)}
+.podsum h2{font-size:24px;margin:0 0 16px}
+.podsum dl{display:grid;grid-template-columns:auto auto;gap:10px 0;margin:0 0 20px;font-size:15px}
+.podsum dd{margin:0;text-align:right;padding-left:16px}
+.podsum .razem{font-weight:700;font-size:18px;padding-top:12px;border-top:1px solid var(--linia)}
+.podsum dd.razem{font:500 24px/1 Lora,Georgia,serif;color:var(--bordo)}
+.podsum .btn{width:100%}
+.podsum .kod{font-size:14.5px;margin:0 0 14px;color:var(--ink2)}
+.podsum .kod span{color:var(--bordo);text-decoration:underline;cursor:pointer}
+.podsum .mini{display:grid;grid-template-columns:56px 1fr auto;gap:12px;align-items:center;margin-bottom:18px;font-size:15px}
+.podsum .mini img{width:56px;aspect-ratio:600/731;object-fit:cover;border-radius:3px}
+.podsum .mini b{font-weight:700}
+.platnosc{border:1.5px solid var(--bordo);border-radius:6px;padding:16px 18px;display:grid;gap:4px}
+.platnosc b{color:var(--bordo);font-size:17px}
+.platnosc span{font-size:14.5px;color:var(--ink2)}
+.logowanie{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px);align-items:start}
+.logowanie .ramka h2{margin-top:0}
+.konto{display:grid;grid-template-columns:240px minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start}
+.konto-menu ul{list-style:none;padding:0!important;margin:0}
+.konto-menu li{margin:0}
+.konto-menu a{display:block;padding:12px 0 12px 14px;border-bottom:1px solid var(--linia);text-decoration:none;color:var(--ink)!important;border-left:3px solid transparent}
+.konto-menu .is-active a{color:var(--bordo)!important;font-weight:700;border-left-color:var(--bordo)}
+.konto-tresc h2{margin-top:0}
+.kafle{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px;margin-top:24px}
+.kafle a{display:grid;gap:6px;padding:22px;border:1px solid var(--linia);border-radius:6px;text-decoration:none;color:var(--ink)!important;transition:border-color .2s}
+.kafle a:hover{border-color:var(--bordo)}
+.kafle b{font:500 21px/1.2 Lora,Georgia,serif;color:var(--bordo)}
+.kafle span{font-size:14.5px;color:var(--ink2)}
+.lekcje{list-style:none;padding:0!important;counter-reset:l}
+.lekcje li{margin:0}
+.lekcje a{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid var(--linia);text-decoration:none;color:var(--ink)!important;font-weight:600}
+.lekcje span{font-weight:400;font-size:14px;color:#1E5A2B}
+.tabela{width:100%;border-collapse:collapse;font-size:15px}
+.tabela th{text-align:left;font-size:13.5px;color:var(--ink2);font-weight:700;padding:10px 12px 10px 0;border-bottom:1.5px solid var(--linia)}
+.tabela td{padding:14px 12px 14px 0;border-bottom:1px solid var(--linia);vertical-align:middle}
+.mini-btn{min-height:40px!important;padding:0 16px!important;font-size:14px!important;margin:0!important;width:auto!important}
+.lekcja-film{max-width:900px;margin-bottom:28px}
+@media (max-width:900px){
+ .koszyk,.kasa,.logowanie,.konto{grid-template-columns:1fr}
+ .podsum{position:static}
+}
+@media (max-width:560px){
+ .koszyk-poz{grid-template-columns:84px 1fr}
+ .koszyk-poz img{width:84px}
+ .koszyk-poz .kw{grid-column:2}
+ .tabela th:nth-child(2),.tabela td:nth-child(2){display:none}
+}
+/* miejsca do uzupełnienia (tylko podgląd) */
+.uzupelnij{margin:clamp(28px,4vw,48px) 0 0;border:2px dashed var(--bordo);background:#FBF3EE;border-radius:6px;padding:16px 20px;max-width:860px}
+.strona-tresc > .wrap:first-child .uzupelnij{margin:0 0 clamp(24px,3vw,40px)}
+.uzupelnij b{display:inline-block;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:var(--bordo);padding:3px 9px;border-radius:3px}
+.uzupelnij p{margin:10px 0 0;font-size:15.5px;line-height:1.55;color:var(--ink)}

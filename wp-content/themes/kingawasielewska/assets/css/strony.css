@@ -1,0 +1,62 @@
+/* podstrony, sklep, konto klienta */
+.menu .konto-link{font-size:15px;color:var(--ink2)}
+.strona-glowka{background:var(--szary);padding:clamp(36px,6vw,72px) 0 clamp(28px,4vw,48px);border-bottom:1px solid var(--linia)}
+.strona-glowka h1{font-size:clamp(34px,4.4vw,58px);color:var(--bordo);max-width:18em}
+.strona-glowka .lead{margin-top:14px;font-size:clamp(17px,1.4vw,19.5px);color:var(--ink2);max-width:40em}
+.okruszki{font-size:14px;color:var(--ink2);margin-bottom:14px}
+.okruszki a{color:var(--ink2)}
+.strona-tresc{padding:clamp(40px,6vw,80px) 0}
+.tresc{max-width:var(--max)}
+.tresc > p,.tresc > ul,.tresc > ol,.tresc > h2,.tresc > h3,.tresc > details{max-width:46em}
+.tresc h2{margin:1.4em 0 .5em}
+.tresc h2:first-child{margin-top:0}
+.tresc h3{margin:1.2em 0 .4em;color:var(--bordo-c)}
+.tresc ul:not(.lista):not(.products),.tresc ol{padding-left:1.2em}
+.tresc li{margin-bottom:.4em}
+.tresc a:not(.btn){color:var(--bordo)}
+.tresc .przyciski{display:flex;flex-wrap:wrap;gap:12px;margin:1.6em 0}
+.tresc .dwie{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px);align-items:start}
+.tresc .ramka{background:var(--szary);border-radius:6px;padding:clamp(20px,3vw,32px)}
+.tresc .ramka img{border-radius:4px}
+.tresc .cena-duza{font:500 clamp(30px,3vw,40px)/1 Lora,Georgia,serif;color:var(--bordo);margin:.2em 0 .6em}
+.tresc details{border-bottom:1px solid var(--linia);padding:14px 0}
+.tresc summary{cursor:pointer;font-weight:700}
+.ukryte{position:absolute!important;left:-9999px!important;width:1px;height:1px;overflow:hidden}
+.komunikat{grid-column:1/-1;padding:12px 16px;border-radius:4px;margin:0 0 10px;font-weight:600}
+.komunikat.ok{background:#E6F2E8;color:#1E5A2B}
+.komunikat.blad{background:#FBE9E7;color:#8A1F11}
+.blokada{background:var(--szary);border-left:4px solid var(--bordo);padding:24px 28px;border-radius:4px;max-width:46em}
+.blokada h2{font-size:clamp(24px,2.4vw,30px);margin:0 0 .5em}
+.lekcje-nav{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:40px;padding-top:24px;border-top:1px solid var(--linia)}
+.kurs-lista{margin-bottom:28px}
+.kurs-lista h3{color:var(--bordo);margin-bottom:.4em}
+.program{clear:both;margin:40px 0;max-width:46em;padding-top:8px}
+.program ol{padding-left:1.2em}
+
+/* WooCommerce */
+.woo .woocommerce-breadcrumb{display:none}
+.woocommerce ul.products{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:24px;margin:0!important;padding:0!important}
+.woocommerce ul.products::before,.woocommerce ul.products::after{display:none!important}
+.woocommerce ul.products li.product{width:auto!important;margin:0!important;float:none!important;background:#fff;border:1px solid var(--linia);border-radius:6px;padding:20px!important;display:flex;flex-direction:column}
+.woocommerce ul.products li.product .woocommerce-loop-product__title{font:500 21px/1.25 Lora,Georgia,serif!important;color:var(--ink);padding:.6em 0 .3em!important}
+.woocommerce ul.products li.product .price{color:var(--bordo)!important;font:500 24px/1 Lora,Georgia,serif!important;margin:.3em 0 1em!important}
+.woocommerce ul.products li.product .button{margin-top:auto!important}
+.woocommerce a.button,.woocommerce button.button,.woocommerce input.button,.woocommerce #respond input#submit,.woocommerce a.button.alt,.woocommerce button.button.alt{background:var(--bordo)!important;color:#fff!important;border-radius:4px!important;font:700 16px/1 Manrope,Arial,sans-serif!important;padding:16px 26px!important;min-height:52px}
+.woocommerce a.button:hover,.woocommerce button.button:hover{background:var(--bordo-h)!important}
+.woocommerce div.product .product_title{font-size:clamp(30px,3.4vw,44px);color:var(--bordo)}
+.woocommerce div.product p.price{color:var(--bordo)!important;font:500 32px/1 Lora,Georgia,serif!important;margin:.4em 0 .8em}
+.woocommerce div.product form.cart{margin:1.4em 0}
+.woocommerce div.product form.cart .quantity{display:none}
+.woocommerce-tabs{clear:both;padding-top:32px}
+.woocommerce div.product .woocommerce-tabs ul.tabs{display:none}
+.woocommerce .woocommerce-message,.woocommerce .woocommerce-info,.woocommerce .woocommerce-error{border-top-color:var(--bordo)!important}
+.woocommerce .woocommerce-message::before,.woocommerce .woocommerce-info::before{color:var(--bordo)!important}
+.woocommerce form .form-row input.input-text,.woocommerce form .form-row textarea,.woocommerce form .form-row select{border:1px solid var(--linia);border-radius:4px;padding:12px 14px;font:inherit}
+.woocommerce-account .woocommerce-MyAccount-navigation ul{list-style:none;padding:0;margin:0 0 24px}
+.woocommerce-account .woocommerce-MyAccount-navigation li a{display:block;padding:10px 0;border-bottom:1px solid var(--linia);text-decoration:none}
+.woocommerce-account .woocommerce-MyAccount-navigation li.is-active a{color:var(--bordo);font-weight:700}
+
+@media (max-width:760px){
+ .tresc .dwie{grid-template-columns:1fr}
+ .woocommerce div.product div.images,.woocommerce div.product div.summary{width:100%!important;float:none!important}
+}
