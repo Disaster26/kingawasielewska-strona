@@ -60,3 +60,28 @@
  .tresc .dwie{grid-template-columns:1fr}
  .woocommerce div.product div.images,.woocommerce div.product div.summary{width:100%!important;float:none!important}
 }
+
+/* terminy, fakty, mapa, wzory formularzy */
+.tresc .terminy{list-style:none;padding:0!important;margin:1em 0 1.6em;display:grid;gap:12px;max-width:46em}
+.tresc .terminy li{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;background:var(--szary);border-left:4px solid var(--bordo);border-radius:4px;padding:16px 20px;margin:0}
+.terminy-ed{font-size:14px;font-weight:700;color:var(--ink2);text-transform:uppercase;letter-spacing:.06em}
+.terminy strong{font:500 clamp(19px,1.8vw,23px)/1.3 Lora,Georgia,serif;color:var(--bordo)}
+.terminy-godz{color:var(--ink2)}
+.terminy em{flex-basis:100%;font-style:normal;font-weight:600;color:var(--bordo)}
+.tresc .fakty{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:1.4em 0;max-width:46em;padding:0!important;list-style:none}
+.tresc .fakty li{background:var(--szary);border-radius:4px;padding:14px 16px;margin:0;font-size:15px;color:var(--ink2)}
+.tresc .fakty b{display:block;font:500 22px/1.2 Lora,Georgia,serif;color:var(--bordo);margin-bottom:2px}
+.tresc .moduly{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin:1em 0 1.6em}
+.tresc .moduly section{border:1px solid var(--linia);border-radius:6px;padding:18px 20px}
+.tresc .moduly h3{margin:0 0 .5em;font-size:19px}
+.tresc .moduly ol{margin:0;font-size:15.5px;color:var(--ink2)}
+.tresc .moduly li{margin-bottom:.25em}
+.mapa{margin:1.2em 0 .5em;border-radius:6px;overflow:hidden;background:var(--szary);max-width:var(--max)}
+.mapa iframe{display:block;width:100%;height:clamp(300px,40vw,420px);border:0}
+.mapa-link{font-weight:600}
+.tresc .adres{font-size:18px;line-height:1.6}
+.tresc .wzor{background:#fff;border:1px solid var(--linia);border-radius:6px;padding:clamp(20px,3vw,36px);max-width:46em;margin:1.2em 0}
+.tresc .wzor p{margin:0 0 .9em}
+.tresc .wzor .linia{border-bottom:1px dotted var(--ink2);min-height:1.8em;margin:0 0 .9em}
+@media (max-width:760px){.tresc .terminy li{padding:14px 16px}}
+@media print{header.top,.stopka,.strona-glowka,.cookie,.uzupelnij,.nie-drukuj{display:none!important}.tresc .wzor{border:0;padding:0}}
