@@ -85,3 +85,5 @@
 .tresc .wzor .linia{border-bottom:1px dotted var(--ink2);min-height:1.8em;margin:0 0 .9em}
 @media (max-width:760px){.tresc .terminy li{padding:14px 16px}}
 @media print{header.top,.stopka,.strona-glowka,.cookie,.uzupelnij,.nie-drukuj{display:none!important}.tresc .wzor{border:0;padding:0}}
+.tresc .wideo{position:relative;margin:0 0 28px;border-radius:6px;overflow:hidden;background:#000}
+.tresc .wideo iframe{display:block;width:100%;aspect-ratio:16/9;height:auto;border:0}
