@@ -87,3 +87,9 @@
 @media print{header.top,.stopka,.strona-glowka,.cookie,.uzupelnij,.nie-drukuj{display:none!important}.tresc .wzor{border:0;padding:0}}
 .tresc .wideo{position:relative;margin:0 0 28px;border-radius:6px;overflow:hidden;background:#000}
 .tresc .wideo iframe{display:block;width:100%;aspect-ratio:16/9;height:auto;border:0}
+.tresc .materialy{list-style:none;margin:8px 0 28px;padding:0;display:grid;gap:12px;max-width:52em}
+.tresc .material{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;padding:16px 20px;background:var(--szary);border-radius:6px;margin:0}
+.tresc .material-opis{flex:1 1 260px;display:flex;flex-direction:column;gap:2px}
+.tresc .material-opis span{font-size:.92em;opacity:.8}
+.tresc .material audio{flex:1 1 260px;max-width:100%;height:40px}
+.tresc .material .mini-btn{flex:0 0 auto;padding:10px 18px;font-size:15px}
