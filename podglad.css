@@ -64,6 +64,8 @@
  .koszyk-poz img{width:84px}
  .koszyk-poz .kw{grid-column:2}
  .tabela th:nth-child(2),.tabela td:nth-child(2){display:none}
+ .tabela-pliki th:nth-child(1),.tabela-pliki td:nth-child(1){display:none}
+ .tabela-pliki th:nth-child(2),.tabela-pliki td:nth-child(2){display:table-cell}
 }
 /* miejsca do uzupełnienia (tylko podgląd) */
 .uzupelnij{margin:clamp(28px,4vw,48px) 0 0;border:2px dashed var(--bordo);background:#FBF3EE;border-radius:6px;padding:16px 20px;max-width:860px}
