@@ -39,8 +39,8 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 .woocommerce form .form-row .required { visibility: visible; }
 /*# sourceURL=woocommerce-inline-inline-css */
 </style>
-<link rel='stylesheet' id='kw-main-css' href='../../wp-content/themes/kingawasielewska/assets/css/main.css?ver=1.0.4' media='all' />
-<link rel='stylesheet' id='kw-strony-css' href='../../wp-content/themes/kingawasielewska/assets/css/strony.css?ver=1.0.4' media='all' />
+<link rel='stylesheet' id='kw-main-css' href='../../wp-content/themes/kingawasielewska/assets/css/main.css?ver=1.0.5' media='all' />
+<link rel='stylesheet' id='kw-strony-css' href='../../wp-content/themes/kingawasielewska/assets/css/strony.css?ver=1.0.5' media='all' />
 
 
 
@@ -79,6 +79,11 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 <h2>Wsparcie do zadania nr 3</h2>
 <ul class="materialy"><li class="material material-mp3"><div class="material-opis"><b>Przykładowy świadomy oddech</b><span>Ok. 8 minut. Czy zauważasz, czego tutaj zabrakło?</span></div><span class="odtwarzacz" aria-hidden="true"><i></i></span><span class="btn obrys mini-btn">Pobierz mp3</span></li><li class="material material-mp3"><div class="material-opis"><b>Przykładowe nagranie z pomiarem pauzy kontrolnej</b><span>Ok. 3 minuty</span></div><span class="odtwarzacz" aria-hidden="true"><i></i></span><span class="btn obrys mini-btn">Pobierz mp3</span></li><li class="material"><div class="material-opis"><b>Tabelka: pomiar pauzy kontrolnej</b><span>Do wydruku, na codzienne wyniki PK</span></div><span class="btn obrys mini-btn">Pobierz PDF</span></li></ul>
 <p class="mala">W podglądzie przyciski są nieaktywne. Na stronie nagrania odsłuchuje i pobiera tylko kursantka, której ta część jest odblokowana.</p>
+<h2>Tabela pomiaru pauzy kontrolnej</h2>
+<p>Tutaj zapisuj swoje wyniki pauzy kontrolnej (PK): datę, porę pomiaru i wynik w sekundach. Jak wykonać pomiar, usłyszysz w przykładowym nagraniu z pomiarem PK powyżej. Wyniki zapisują się na Twoim koncie, więc zobaczysz je na telefonie i na komputerze. Tabelę możesz też wydrukować albo pobrać wyżej wersję PDF do wypełniania ręcznie.</p>
+<div class="tabela-pk" data-dni="28" data-pk="{}"><div class="tabela-pk-druk-tytul">Pomiar pauzy kontrolnej</div><table><thead><tr><th scope="col">Dzień</th><th scope="col">Data</th><th scope="col">Pora pomiaru</th><th scope="col">Wynik (sekundy)</th><th scope="col">Uwagi (samopoczucie, sen, ćwiczenia)</th></tr></thead><tbody></tbody></table><div class="tabela-pk-pasek nie-drukuj"><span class="tabela-pk-podsumowanie" aria-live="polite"></span><span class="tabela-pk-stan" aria-live="polite"></span></div><div class="tabela-pk-przyciski nie-drukuj"><button type="button" class="btn obrys mini-btn" data-pk="dodaj">Dodaj 7 dni</button><button type="button" class="btn mini-btn" data-pk="drukuj">Drukuj tabelę</button></div></div>
+<p class="mala">W podglądzie tabela działa naprawdę, ale wyniki zapamiętuje tylko ta przeglądarka. Na stronie zapisują się na koncie kursantki.</p>
+<script src="../../pomiar-pk.js" defer></script>
 <div class="lekcje-nav"><a class="btn obrys" href="../../moje-konto/kursy/">Moje kursy</a><span class="mala">Następną część odblokuję po naszym spotkaniu</span></div>
 </div></section>
 </main>
@@ -128,7 +133,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 
 
 
-<script data-wp-strategy="defer" defer id="kw-main-js" src="../../wp-content/themes/kingawasielewska/assets/js/main.js?ver=1.0.4"></script>
+<script data-wp-strategy="defer" defer id="kw-main-js" src="../../wp-content/themes/kingawasielewska/assets/js/main.js?ver=1.0.5"></script>
 <script src="../../podglad.js" defer></script>
 </body>
 </html>
